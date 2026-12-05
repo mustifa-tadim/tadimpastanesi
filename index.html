@@ -64,6 +64,7 @@
       .ticker-track span:nth-of-type(3){display:block!important}
       .nav-cta{white-space:nowrap;max-width:128px;overflow:hidden;text-overflow:ellipsis}
     }
+    .assistant-modal{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:20px;background:#251c1ccc;opacity:0;visibility:hidden;transition:opacity .2s ease,visibility .2s ease}.assistant-modal.is-open{opacity:1;visibility:visible}.assistant-dialog{width:min(520px,100%);max-height:min(720px,90vh);overflow:auto;background:var(--paper);border:1px solid var(--line);border-radius:24px;box-shadow:0 28px 80px #160e0c55;padding:24px}.assistant-dialog-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}.assistant-dialog h2{font:600 30px/1.1 var(--serif);margin:0 0 7px}.assistant-dialog p{color:var(--muted);font-size:13px;line-height:1.6;margin:0}.assistant-close{border:0;background:#f3e9dc;color:var(--berry);border-radius:50%;width:34px;height:34px;font-size:22px;cursor:pointer}.assistant-form{display:flex;gap:8px;margin-top:22px}.assistant-input{flex:1;min-width:0;border:1px solid #dfcdb8;border-radius:12px;padding:12px 13px;font:14px var(--sans);color:var(--ink);background:#fffdf8}.assistant-send{border:0;border-radius:12px;background:var(--berry);color:#fff8f0;padding:0 16px;font-weight:700;cursor:pointer}.assistant-log{display:flex;flex-direction:column;gap:10px;margin-top:18px;min-height:60px}.assistant-msg{border-radius:14px;padding:10px 12px;font-size:13px;line-height:1.55;white-space:pre-wrap}.assistant-msg.user{align-self:flex-end;background:#f2e4d6;color:var(--ink);max-width:88%}.assistant-msg.bot{align-self:flex-start;background:#fff8ee;border:1px solid #ead9c3;color:#5f554b;max-width:94%}.assistant-stock{display:flex;gap:7px;flex-wrap:wrap;margin-top:17px}.assistant-stock button{border:1px solid #e8cdb5;border-radius:99px;background:#fff8ee;color:var(--berry);padding:8px 10px;font:600 11px var(--sans);cursor:pointer}.assistant-stock button:hover{background:#f4dfca}
   </style>
 </head>
 <body>
@@ -100,6 +101,14 @@
       <path d="M47 32c-13-7-4-20 4-12 7-9 18 1 7 11l-7 5Z" fill="#b84455"/><path d="M51 21q-7-9 1-11 3 7-1 11m4 0q0-9 8-8-2 7-8 8" fill="#5a754c"/>
     </svg>
   </div>
+  <div class="assistant-modal" hidden role="dialog" aria-modal="true" aria-labelledby="assistant-title">
+    <div class="assistant-dialog">
+      <div class="assistant-dialog-head"><div><h2 id="assistant-title">Tadım Asistanı</h2><p>Stok, öneri ve ürünler hakkında sorunu yazabilirsin.</p></div><button class="assistant-close" type="button" aria-label="Asistanı kapat">×</button></div>
+      <div class="assistant-stock"><button type="button" data-question="Bugün hangi ürünler stokta?">Stokta ne var?</button><button type="button" data-question="Bana tatlı bir ürün önerir misin?">Tatlı öner</button><button type="button" data-question="Çayın yanında ne önerirsin?">Çay yanı öner</button></div>
+      <div class="assistant-log" aria-live="polite"><div class="assistant-msg bot">Merhaba! Ürünler ve stok durumu hakkında yardımcı olabilirim.</div></div>
+      <form class="assistant-form"><input class="assistant-input" aria-label="Asistana soru yaz" placeholder="Örn. Çilekli pasta stokta mı?" autocomplete="off"><button class="assistant-send" type="submit">Sor</button></form>
+    </div>
+  </div>
   <div class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Büyütülmüş fotoğraf">
     <button class="lightbox-close" type="button" aria-label="Kapat">×</button>
     <button class="lightbox-arrow lightbox-prev" type="button" aria-label="Önceki fotoğraf">‹</button>
@@ -110,7 +119,7 @@
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const mascot = document.querySelector('.cursor-mascot');
     const mascotPupils = Array.from(document.querySelectorAll('.mascot-pupil'));
-    mascot?.addEventListener('click', () => mascot.classList.toggle('is-open'));
+    mascot?.addEventListener('click', () => openAssistant());
     mascot?.addEventListener('mouseleave', () => mascot.classList.remove('is-open'));
     mascot?.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); mascot.classList.toggle('is-open'); } });
     document.querySelectorAll('.assistant-choice').forEach(choice => choice.addEventListener('click', event => {
@@ -118,6 +127,34 @@
       const answer = mascot?.querySelector('.assistant-answer');
       if (answer) answer.textContent = choice.dataset.answer || 'Bugün için güzel bir seçim!';
     }));
+    const assistantModal = document.querySelector('.assistant-modal');
+    const assistantDialog = assistantModal?.querySelector('.assistant-dialog');
+    const assistantForm = assistantModal?.querySelector('.assistant-form');
+    const assistantInput = assistantModal?.querySelector('.assistant-input');
+    const assistantLog = assistantModal?.querySelector('.assistant-log');
+    function openAssistant() { if (!assistantModal) return; assistantModal.hidden = false; requestAnimationFrame(() => assistantModal.classList.add('is-open')); mascot?.classList.remove('is-open'); assistantInput?.focus(); }
+    function closeAssistant() { if (!assistantModal) return; assistantModal.classList.remove('is-open'); window.setTimeout(() => { assistantModal.hidden = true; }, 220); }
+    mascot?.addEventListener('keydown', event => { if (event.key === 'Enter') openAssistant(); });
+    assistantModal?.querySelector('.assistant-close')?.addEventListener('click', closeAssistant);
+    assistantModal?.addEventListener('click', event => { if (event.target === assistantModal) closeAssistant(); });
+    assistantDialog?.addEventListener('click', event => event.stopPropagation());
+    function addAssistantMessage(text, type) { const item = document.createElement('div'); item.className = `assistant-msg ${type}`; item.textContent = text; assistantLog?.append(item); assistantLog?.scrollTo({ top: assistantLog.scrollHeight, behavior: 'smooth' }); }
+    async function askAssistant(question) {
+      if (!question?.trim()) return;
+      addAssistantMessage(question.trim(), 'user');
+      if (assistantInput) assistantInput.value = '';
+      try {
+        const response = await fetch('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: question.trim() }) });
+        if (!response.ok) throw new Error('API unavailable');
+        const data = await response.json();
+        addAssistantMessage(data.reply || 'Şu anda yanıt veremiyorum.', 'bot');
+      } catch {
+        const text = /stok|var mı|mevcut/i.test(question) ? 'Demo stok bilgisi: çilekli yaş pasta, fırın ürünleri ve çay yanı tatlıları listede görünüyor. Kesin stok için pastaneyi araman en doğrusu.' : 'Bunu Gemini bağlantısı aktif olduğunda daha ayrıntılı yanıtlayacağım. Şimdilik çay yanı için fıstıklı çikolatalı pastayı öneririm.';
+        addAssistantMessage(text, 'bot');
+      }
+    }
+    assistantForm?.addEventListener('submit', event => { event.preventDefault(); askAssistant(assistantInput?.value || ''); });
+    assistantModal?.querySelectorAll('[data-question]').forEach(button => button.addEventListener('click', () => askAssistant(button.dataset.question || '')));
     window.addEventListener('pointermove', event => {
       if (event.pointerType === 'touch' || !mascot) return;
       const box = mascot.getBoundingClientRect();
