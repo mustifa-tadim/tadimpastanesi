@@ -111,6 +111,7 @@
     const mascot = document.querySelector('.cursor-mascot');
     const mascotPupils = Array.from(document.querySelectorAll('.mascot-pupil'));
     mascot?.addEventListener('click', () => mascot.classList.toggle('is-open'));
+    mascot?.addEventListener('mouseleave', () => mascot.classList.remove('is-open'));
     mascot?.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); mascot.classList.toggle('is-open'); } });
     document.querySelectorAll('.assistant-choice').forEach(choice => choice.addEventListener('click', event => {
       event.stopPropagation();
