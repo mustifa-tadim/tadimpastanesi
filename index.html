@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e7">
+  <meta name="description" content="Tadım Pastanesi — Trabzon Ortahisar'da günlük tatlılar, taze pastalar ve küçük mutluluklar.">
+  <title>Tadım Pastanesi — Her dilimde güzel bir an</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&display=swap');
+    :root{--cream:#f8f6f2;--paper:#fffefa;--ink:#29241f;--muted:#777067;--berry:#d96b32;--berry2:#ee8a45;--gold:#d9aa68;--line:#e9dfd1;--green:#53634d;--serif:'Fredoka','Trebuchet MS',sans-serif;--sans:'DM Sans',Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    .topline{height:34px;background:var(--berry);color:#fff4e8;display:flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+    header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e8dfd2}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:42px;height:42px;border-radius:50%;background:var(--berry);color:#fff4e8;display:grid;place-items:center;font-family:var(--serif);font-size:22px}.brand-name{font-family:var(--serif);font-size:21px;font-weight:700;letter-spacing:-.03em}.brand-sub{display:block;font:10px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:2px}.nav{display:flex;align-items:center;gap:34px;font-size:13px;color:#5e574e}.nav a{transition:color .2s}.nav a:hover{color:var(--berry)}.nav-cta{padding:12px 18px;border:1px solid #b99479;border-radius:99px;color:var(--berry)!important}
+    .hero{min-height:610px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4%;padding:56px 0 74px}.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--berry);font-weight:700;display:flex;gap:10px;align-items:center}.eyebrow:before{content:'';width:28px;height:1px;background:var(--gold)}h1,h2,h3,p{margin-top:0}h1{font:600 clamp(46px,6vw,76px)/1.05 var(--serif);letter-spacing:-.045em;max-width:560px;margin:20px 0}.hero h1 em{color:var(--berry);font-weight:500}.hero-copy{color:#71695e;font-size:16px;line-height:1.8;max-width:440px}.actions{display:flex;align-items:center;gap:22px;margin-top:30px}.btn{border:0;border-radius:99px;background:var(--berry);color:#fff8f0;padding:15px 23px;font-weight:600;font-size:13px;display:inline-flex;align-items:center;gap:12px;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px);background:#b65326}.text-link{font-size:13px;font-weight:600;color:var(--berry)}.arrow{font-size:18px}.hero-note{display:flex;align-items:center;gap:12px;margin-top:44px;color:#7a7166;font-size:12px}.avatars{display:flex}.avatar{width:27px;height:27px;border-radius:50%;border:2px solid var(--cream);margin-right:-7px;background:#d5a787}.avatar:nth-child(2){background:#8d9b80}.avatar:nth-child(3){background:#e1c27f}.hero-art{position:relative;min-height:490px;display:grid;place-items:center}.art-halo{width:min(420px,90%);aspect-ratio:1;border-radius:50%;background:#efe3d2;position:absolute}.cake-card{position:relative;width:min(410px,90%);height:435px;border-radius:48% 48% 28px 28px;overflow:hidden;background:linear-gradient(155deg,#e8cda7,#c7886e 65%,#c86b3f);box-shadow:0 24px 60px #7a483026;display:grid;place-items:center}.cake-card:before{content:'';position:absolute;inset:16px;border:1px solid #fff8e4aa;border-radius:48% 48% 20px 20px}.cake-svg{width:85%;position:relative;filter:drop-shadow(0 18px 16px #50332e42);animation:float 5s ease-in-out infinite}.art-caption{position:absolute;right:-2px;bottom:56px;background:var(--paper);padding:14px 19px;border-radius:14px;box-shadow:0 12px 32px #3d302013;font-family:var(--serif);font-size:16px;transform:rotate(2deg)}.art-caption small{display:block;font:10px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:5px}.spark{position:absolute;color:var(--gold);font-size:24px;animation:twinkle 3s ease-in-out infinite}.s1{top:62px;right:62px}.s2{bottom:110px;left:12px;font-size:17px;animation-delay:1s}
+    .ticker{background:#efe5d7;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}.ticker-track{display:flex;justify-content:center;gap:36px;padding:17px 10px;color:#716456;font:12px var(--sans);letter-spacing:.11em;text-transform:uppercase}.ticker b{color:var(--berry);font-size:14px}
+    section{padding:100px 0}.section-head{text-align:center;margin:0 auto 48px;max-width:590px}.section-head h2{font:600 clamp(36px,4vw,50px)/1.1 var(--serif);letter-spacing:-.035em;margin:16px 0}.section-head p{font-size:14px;color:var(--muted);line-height:1.7}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.menu-card{background:var(--paper);border:1px solid #eee5d9;border-radius:18px;padding:14px;transition:transform .25s,box-shadow .25s}.menu-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px #392b1b10}.food-art{height:210px;border-radius:12px;display:grid;place-items:center;overflow:hidden;position:relative}.food-art svg{width:76%;height:90%;filter:drop-shadow(0 12px 12px #3b2a241b)}.food-art.one{background:#f3e5d2}.food-art.two{background:#f1e8dc}.food-art.three{background:#eee2d9}.tag{position:absolute;top:12px;left:12px;background:#fffdf2e8;border-radius:99px;padding:7px 10px;font-size:10px;letter-spacing:.06em;color:#695b4b}.menu-title{display:flex;justify-content:space-between;align-items:baseline;margin:16px 3px 6px}.menu-title h3{font:600 20px var(--serif);margin:0}.menu-title span{font-size:12px;color:var(--berry);font-weight:700}.menu-card p{margin:0 3px 7px;color:#80786e;font-size:12px;line-height:1.6}
+    .story{background:#ede5d9}.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}.story-visual{min-height:390px;border-radius:20px;background:#d9c7ad;position:relative;overflow:hidden;display:grid;place-items:center}.story-visual:before,.story-visual:after{content:'';position:absolute;border-radius:50%;border:1px solid #fff7e777;width:290px;height:290px}.story-visual:after{width:350px;height:350px}.story-plate{position:relative;width:190px;height:190px;border-radius:50%;background:#fffaf0;box-shadow:0 20px 30px #47321d2b;display:grid;place-items:center;z-index:1}.story-plate svg{width:130px}.story-label{position:absolute;bottom:24px;left:26px;background:#fffaf0;padding:11px 15px;border-radius:10px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--berry)}.story-copy h2{font:600 clamp(36px,4vw,52px)/1.1 var(--serif);letter-spacing:-.035em;margin:16px 0}.story-copy p{color:#746d63;font-size:14px;line-height:1.85}.values{display:flex;gap:25px;margin-top:28px}.value{border-left:1px solid #cab9a3;padding-left:13px}.value strong{display:block;font:600 17px var(--serif);color:var(--berry)}.value span{display:block;margin-top:4px;font-size:10px;color:#7a7166;letter-spacing:.06em}
+    .visit{padding:90px 0}.visit-panel{background:var(--berry);color:#fff6ed;border-radius:22px;padding:54px 58px;display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;position:relative;overflow:hidden}.visit-panel:after{content:'✳';position:absolute;right:30%;top:-85px;color:#ffffff0c;font-size:260px}.visit-panel h2{font:600 clamp(34px,4vw,48px)/1.1 var(--serif);margin:14px 0}.visit-panel p{color:#f3ded2b8;font-size:14px;line-height:1.7;max-width:440px;margin-bottom:0}.visit-panel .eyebrow{color:#efcfa2}.visit-panel .eyebrow:before{background:#efcfa2}.visit-actions{display:flex;flex-direction:column;gap:12px;position:relative;z-index:1}.btn-light{background:#fff8ee;color:var(--berry);white-space:nowrap}.btn-light:hover{background:#f1dfca}.map-link{font-size:12px;color:#f5dfcc;text-align:center;text-decoration:underline;text-underline-offset:3px}.hours{margin-top:26px;display:flex;gap:30px;color:#f0ddc9;font-size:12px}.hours span{display:flex;gap:8px;align-items:center}.hours b{color:#fff6ed;font-weight:600}
+    footer{border-top:1px solid var(--line);padding:26px 0 34px;display:flex;justify-content:space-between;align-items:center;color:#81796f;font-size:11px}.footer-brand{font:600 17px var(--serif);color:var(--ink)}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:translateY(0)}@keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-9px) rotate(-1deg)}}@keyframes twinkle{0%,100%{opacity:.45;transform:scale(.9)}50%{opacity:1;transform:scale(1.08)}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+    @media(max-width:760px){.wrap{width:min(100% - 36px,560px)}header{height:70px}.nav{gap:14px}.nav a:not(.nav-cta){display:none}.brand-name{font-size:19px}.hero{grid-template-columns:1fr;padding:56px 0 45px;gap:18px}.hero-art{min-height:390px}.cake-card{height:350px;width:min(340px,88%)}.art-caption{right:0;bottom:40px}.ticker-track{justify-content:flex-start;white-space:nowrap;gap:24px}.ticker-track span:nth-of-type(n+4){display:none}section{padding:74px 0}.menu-grid{grid-template-columns:1fr;max-width:420px;margin:auto}.food-art{height:230px}.story-grid{grid-template-columns:1fr;gap:36px}.story-visual{min-height:310px}.visit-panel{grid-template-columns:1fr;padding:36px 26px;gap:25px}.visit-actions{align-items:flex-start}.map-link{padding-left:4px}.hours{flex-wrap:wrap;gap:14px 20px}footer{gap:12px;align-items:flex-start;flex-direction:column}}
+      .menu-coming{max-width:850px;margin:auto;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px;display:grid;grid-template-columns:190px 1fr;gap:28px;align-items:center;box-shadow:0 14px 40px #392b1b08}.menu-illustration{height:170px;border-radius:14px;background:#f1e5d5;display:grid;place-items:center;color:var(--berry);font-size:62px}.menu-coming h3{font:600 27px var(--serif);margin:0 0 9px}.menu-coming p{font-size:13px;color:var(--muted);line-height:1.75;margin:0}.menu-date{display:inline-flex;margin-top:14px;padding:8px 12px;border-radius:99px;background:#f2e8dc;color:var(--berry);font-size:11px;font-weight:700;letter-spacing:.04em}.location{padding-top:0}.location-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:grid;grid-template-columns:1.15fr .85fr;box-shadow:0 18px 42px #392b1b0b}.location-map{width:100%;height:330px;border:0;display:block;background:#e9dfd1}.location-info{padding:35px;display:flex;flex-direction:column;justify-content:center}.location-info h3{font:600 27px var(--serif);margin:13px 0}.location-info p{font-size:13px;color:var(--muted);line-height:1.75;margin:0 0 8px}.location-info .btn{align-self:flex-start;margin-top:14px}@media(max-width:760px){.menu-coming{grid-template-columns:1fr;padding:17px;gap:18px}.menu-illustration{height:140px}.menu-coming h3{font-size:24px}.location-card{grid-template-columns:1fr}.location-map{height:270px}.location-info{padding:26px}}
+      .photo-gallery{padding-top:96px;padding-bottom:96px}.gallery-head{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:28px}.gallery-head h2{font:600 clamp(34px,4vw,48px)/1.08 var(--serif);letter-spacing:-.035em;margin:15px 0 0}.gallery-head>p{max-width:310px;color:var(--muted);font-size:13px;line-height:1.75;margin:0 0 3px}.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.gallery-card{overflow:hidden;background:var(--paper);border:1px solid #eae4db;border-radius:18px;transition:transform .25s,box-shadow .25s}.gallery-card:hover{transform:translateY(-4px);box-shadow:0 18px 38px #392b1b12}.gallery-placeholder{height:240px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.gallery-placeholder:before,.gallery-placeholder:after{content:'';position:absolute;border:1px solid #ffffff65;border-radius:50%;width:220px;height:220px}.gallery-placeholder:after{width:160px;height:160px}.gallery-place{background:linear-gradient(145deg,#e7d9c8,#c7a88f)}.gallery-sweets{background:linear-gradient(145deg,#eedccf,#b9786d)}.gallery-table{background:linear-gradient(145deg,#e9e4d7,#aaa98d)}.gallery-icon{font-size:64px;color:#fffaf1;position:relative;z-index:1;text-shadow:0 8px 22px #412c2c24}.gallery-count{position:absolute;right:15px;top:15px;color:#fffaf1;font-size:11px;letter-spacing:.12em}.gallery-caption{padding:17px 19px;display:flex;justify-content:space-between;align-items:center;gap:10px}.gallery-caption strong{font:600 17px var(--serif)}.gallery-caption span{font-size:10px;color:var(--muted)}@media(max-width:760px){.gallery-head{display:block}.gallery-head>p{margin-top:15px}.gallery-grid{grid-template-columns:1fr;max-width:460px;margin:auto}.gallery-placeholder{height:220px}.photo-gallery{padding-top:72px;padding-bottom:72px}}
+      .gallery-photo{height:240px;position:relative;overflow:hidden;background:#eee5da}.gallery-photo img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .55s ease}.gallery-card:hover .gallery-photo img{transform:scale(1.035)}.gallery-photo .gallery-count{text-shadow:0 1px 8px #0008}.gallery-caption span{color:var(--berry);font-weight:600}@media(max-width:760px){.gallery-photo{height:220px}}
+      body{background:radial-gradient(ellipse at 50% -15%,#fffdf8 0,#f8f6f2 46%,#f5eee7 100%)}.hero{perspective:1200px}.hero-art{perspective:1000px}.hero-art:before{content:'';position:absolute;width:min(470px,100%);aspect-ratio:1;border:1px solid #df8a5580;border-radius:50%;box-shadow:0 0 0 15px #ffffff26,0 0 0 35px #d8754019;animation:orbit-spin 18s linear infinite}.hero-art:after{content:'✦';position:absolute;left:9%;top:14%;font-size:32px;color:var(--gold);text-shadow:0 0 30px #ffd875;animation:star-dance 2.2s ease-in-out infinite}.art-halo{animation:halo-pulse 3s ease-in-out infinite}.cake-card{transform-style:preserve-3d;animation:cake-carnival 4.8s cubic-bezier(.45,.05,.55,.95) infinite;box-shadow:0 28px 70px #c765304d,0 0 42px #d9aa6840}.cake-svg{animation:float 2.5s ease-in-out infinite}.spark{animation:star-dance 1.5s ease-in-out infinite}.spark.s2{animation-delay:.35s}.hero h1{animation:title-drop 1.2s cubic-bezier(.17,.85,.26,1.25) both}.hero-copy{animation:copy-slide 1.1s .15s cubic-bezier(.2,.8,.2,1) both}.actions .btn{animation:button-pop .7s .55s cubic-bezier(.16,1,.3,1) both}.btn{box-shadow:0 10px 26px #d96b3238;transition:transform .25s,box-shadow .25s,background .25s}.btn:hover{transform:translateY(-6px) scale(1.07) rotate(-1deg);box-shadow:0 18px 36px #d96b3250}.gallery-card{transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}.gallery-card:hover{transform:translateY(-12px) rotateY(5deg) rotateX(2deg) scale(1.035);box-shadow:0 24px 50px #392b1b20}.gallery-photo img{animation:photo-drift 9s ease-in-out infinite alternate}.gallery-card:nth-child(2) .gallery-photo img{animation-delay:-3s}.gallery-card:nth-child(3) .gallery-photo img{animation-delay:-6s}.gallery-card.reveal{opacity:0;transform:translateY(100px) rotateY(-16deg) scale(.84)}.gallery-card.reveal.visible{opacity:1;transform:translateY(0) rotateY(0) scale(1)}.gallery-card:nth-child(2).reveal{transition-delay:.13s}.gallery-card:nth-child(3).reveal{transition-delay:.26s}.reveal{transform:translateY(72px) scale(.92);transition:opacity .95s cubic-bezier(.2,.8,.2,1),transform .95s cubic-bezier(.2,.8,.2,1)}.reveal.visible{transform:translateY(0) scale(1)}.ticker{overflow:hidden}.ticker-track{width:max-content;justify-content:flex-start;animation:marquee-roll 24s linear infinite}.ticker:hover .ticker-track{animation-play-state:paused}.opening-screen{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;overflow:hidden;background:radial-gradient(circle at 50% 45%,#e98a46 0,#d96b32 48%,#5a2e1f 100%);color:#fff8ef;transition:opacity .85s ease,visibility .85s ease}.opening-screen:before,.opening-screen:after{content:'';position:absolute;width:min(74vw,650px);aspect-ratio:1;border:1px solid #fff5df80;border-radius:50%;animation:opening-ring 3.4s cubic-bezier(.2,.8,.2,1) infinite}.opening-screen:after{width:min(88vw,770px);animation-delay:.35s}.opening-screen.opening-done{opacity:0;visibility:hidden;pointer-events:none}.opening-kicker{font-size:10px;letter-spacing:.32em;animation:copy-slide .8s .12s both}.opening-screen strong{font:700 clamp(54px,10vw,112px)/.94 var(--serif);text-align:center;letter-spacing:-.06em;position:relative;z-index:1;animation:intro-boom 1.15s cubic-bezier(.16,1,.3,1) both}.opening-screen em{color:#f0c78a;font-weight:500}.opening-spark{font-size:34px;color:#f0c78a;position:absolute;top:20%;right:22%;animation:star-dance 1.1s ease-in-out infinite}.party-layer{position:fixed;inset:0;z-index:9998;overflow:hidden;pointer-events:none}.party-bit{position:absolute;top:-10vh;left:var(--x);width:var(--w);height:var(--h);border-radius:var(--r);background:var(--c);opacity:.92;animation:confetti-rain var(--dur) var(--delay) cubic-bezier(.2,.7,.3,1) both;box-shadow:0 0 12px #fff4}.hero-copy-wrap.reveal{transform:translateX(-60px);opacity:0}.hero-copy-wrap.reveal.visible{transform:translateX(0);opacity:1}@keyframes orbit-spin{to{transform:rotate(360deg)}}@keyframes halo-pulse{0%,100%{transform:scale(.93);filter:saturate(.8)}50%{transform:scale(1.08);filter:saturate(1.35)}}@keyframes cake-carnival{0%,100%{transform:translateY(0) rotate(-2deg) scale(1)}25%{transform:translateY(-17px) rotate(3deg) scale(1.04)}50%{transform:translateY(5px) rotate(-3deg) scale(.98)}75%{transform:translateY(-12px) rotate(2deg) scale(1.03)}}@keyframes star-dance{0%,100%{transform:rotate(-15deg) scale(.75);opacity:.55}50%{transform:rotate(25deg) scale(1.35);opacity:1}}@keyframes title-drop{0%{opacity:0;transform:translateY(-70px) rotate(-3deg);filter:blur(8px)}70%{transform:translateY(8px) rotate(1deg)}100%{opacity:1;transform:translateY(0);filter:blur(0)}}@keyframes copy-slide{from{opacity:0;transform:translateX(-36px)}to{opacity:1;transform:translateX(0)}}@keyframes button-pop{0%{opacity:0;transform:scale(.5) rotate(-8deg)}75%{transform:scale(1.13) rotate(2deg)}100%{opacity:1;transform:scale(1) rotate(0)}}@keyframes photo-drift{from{transform:scale(1.04) translateX(-1%)}to{transform:scale(1.15) translateX(1%)}}@keyframes marquee-roll{to{transform:translateX(-50%)}}@keyframes opening-ring{0%{transform:scale(.2) rotate(-70deg);opacity:0}45%{opacity:1}100%{transform:scale(1.15) rotate(70deg);opacity:0}}@keyframes intro-boom{0%{opacity:0;transform:scale(.25) rotate(-12deg);filter:blur(18px)}65%{transform:scale(1.12) rotate(3deg);filter:blur(0)}100%{opacity:1;transform:scale(1) rotate(0)}}@keyframes confetti-rain{0%{transform:translate3d(0,-12vh,0) rotate(0) scale(.2);opacity:0}12%{opacity:1}100%{transform:translate3d(var(--drift),115vh,0) rotate(var(--spin)) scale(1.1);opacity:.72}}@media(prefers-reduced-motion:reduce){.opening-screen{display:none}.hero-art:before,.hero-art:after,.art-halo,.cake-card,.cake-svg,.spark,.hero h1,.hero-copy,.actions .btn,.gallery-photo img,.ticker-track,.party-layer{animation:none!important}.reveal,.gallery-card.reveal,.hero-copy-wrap.reveal{opacity:1!important;transform:none!important;transition:none!important}.gallery-card:hover,.btn:hover{transform:none}}
+      .gallery-photo{display:block;width:100%;padding:0;border:0;text-align:left;color:inherit;cursor:zoom-in}.gallery-zoom:focus-visible{outline:3px solid var(--gold);outline-offset:-4px}.lightbox[hidden]{display:none}.lightbox{position:fixed;inset:0;z-index:10001;background:#160e14ed;backdrop-filter:blur(14px);display:grid;grid-template-columns:64px minmax(0,1fr) 64px;align-items:center;justify-items:center;padding:50px 24px 34px;animation:lightbox-fade .25s ease both}.lightbox-figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;max-width:100%;max-height:100%}.lightbox-figure img{display:block;max-width:min(84vw,1450px);max-height:78vh;width:auto;height:auto;object-fit:contain;border-radius:14px;box-shadow:0 24px 90px #0009;animation:lightbox-image .42s cubic-bezier(.16,1,.3,1) both}.lightbox-figure figcaption{color:#fff7eb;font-size:13px;letter-spacing:.05em}.lightbox-close,.lightbox-arrow{border:1px solid #fff6;border-radius:50%;background:#fff2;color:#fff;font-size:30px;line-height:1;width:52px;height:52px;display:grid;place-items:center;cursor:pointer;transition:transform .2s,background .2s}.lightbox-close:hover,.lightbox-arrow:hover{transform:scale(1.12);background:#ffffff35}.lightbox-close{position:absolute;right:24px;top:20px;font-size:32px}.lightbox-arrow{font-size:42px}.lightbox-close:focus-visible,.lightbox-arrow:focus-visible{outline:3px solid var(--gold)}@keyframes lightbox-fade{from{opacity:0}to{opacity:1}}@keyframes lightbox-image{from{opacity:0;transform:scale(.84) rotate(-2deg)}to{opacity:1;transform:scale(1) rotate(0)}}@media(max-width:620px){.lightbox{grid-template-columns:42px minmax(0,1fr) 42px;padding:58px 8px 24px}.lightbox-arrow{width:40px;height:40px;font-size:34px}.lightbox-close{right:12px;top:12px}.lightbox-figure img{max-width:calc(100vw - 96px);max-height:72vh}}@media(prefers-reduced-motion:reduce){.lightbox,.lightbox-figure img{animation:none!important}}
+      .lightbox-arrow{transition:transform .25s cubic-bezier(.2,.8,.2,1),background .25s,box-shadow .25s}.lightbox-prev:hover{transform:translateX(-9px) scale(1.2) rotate(-5deg);box-shadow:0 0 0 9px #fff2,0 0 28px #e7bb75aa}.lightbox-next:hover{transform:translateX(9px) scale(1.2) rotate(5deg);box-shadow:0 0 0 9px #fff2,0 0 28px #e7bb75aa}.lightbox-arrow:active{transform:scale(.78) rotate(12deg);background:#e7bb7566}.lightbox-figure img.photo-exit{animation:photo-slide-out .16s ease both}.lightbox-figure img.photo-enter-right{animation:photo-slide-from-right .38s cubic-bezier(.2,.8,.2,1) both}.lightbox-figure img.photo-enter-left{animation:photo-slide-from-left .38s cubic-bezier(.2,.8,.2,1) both}@keyframes photo-slide-out{to{opacity:0;transform:translateX(-32px) scale(.96);filter:blur(5px)}}@keyframes photo-slide-from-right{from{opacity:0;transform:translateX(72px) scale(.94);filter:blur(7px)}to{opacity:1;transform:translateX(0) scale(1);filter:blur(0)}}@keyframes photo-slide-from-left{from{opacity:0;transform:translateX(-72px) scale(.94);filter:blur(7px)}to{opacity:1;transform:translateX(0) scale(1);filter:blur(0)}}@media(prefers-reduced-motion:reduce){.lightbox-prev:hover,.lightbox-next:hover,.lightbox-arrow:active{transform:none;box-shadow:none}.lightbox-figure img.photo-exit,.lightbox-figure img.photo-enter-right,.lightbox-figure img.photo-enter-left{animation:none!important}}
+      .hero-art.hero-art:before,.art-halo,.spark,.art-caption,.hero-art:after{transition:translate .14s ease-out,rotate .14s ease-out,filter .2s}.hero-art.is-interacting .cake-card{transform:translate3d(var(--move-x),var(--move-y),8px) rotateX(var(--rot-x)) rotateY(var(--rot-y)) rotateZ(var(--twist)) scale(1.06)!important;filter:drop-shadow(0 24px 22px #d96b3245) saturate(1.08);transition:transform .18s ease-out,filter .2s}.hero-art.is-interacting:before{translate:var(--ring-x) var(--ring-y);scale:1.025}.hero-art.is-interacting .art-halo{translate:var(--halo-x) var(--halo-y);scale:1.04;filter:saturate(1.12)}.hero-art.is-interacting .spark{translate:var(--spark-x) var(--spark-y);scale:1.16}.hero-art.is-interacting .art-caption{translate:var(--caption-x) var(--caption-y);rotate:var(--caption-rotate);scale:1.04}.hero-art.is-interacting:after{translate:var(--star-x) var(--star-y);scale:1.12;text-shadow:0 0 36px #ffd875}.hero-art.is-interacting .cake-card:before{inset:9px;border-color:#fff8e4;box-shadow:0 0 36px #fff5}
+      @media(hover:hover){.hero-art:hover:not(.is-interacting) .cake-card{transform:translate3d(12px,-8px,8px) rotateX(5deg) rotateY(-7deg) rotateZ(-1deg) scale(1.06)!important;filter:drop-shadow(0 24px 22px #d96b3245) saturate(1.08)}.hero-art:hover:not(.is-interacting) .art-halo{translate:-7px 5px;scale:1.04}.hero-art:hover:not(.is-interacting) .art-caption{translate:7px 5px;rotate:2deg;scale:1.04}}
+      body{background:radial-gradient(ellipse at 50% -15%,#fffdf8 0,#f8f6f2 46%,#f5eee7 100%);background-attachment:fixed}main>section{translate:0 0}.hero-copy-wrap,.gallery-card,.story-visual,.visit-panel,.location-card{translate:0 0}.hero-art{transition:none;pointer-events:none}
+      .cursor-mascot{position:fixed;right:22px;bottom:20px;z-index:100;width:82px;height:82px;pointer-events:none;filter:drop-shadow(0 10px 18px #d96b3230);rotate:var(--look-tilt,0deg);animation:mascot-float 3.8s ease-in-out infinite;transition:rotate .22s ease-out}.cursor-mascot svg{width:100%;height:100%;overflow:visible}.cursor-mascot .mascot-pupil{transition:cx .12s ease-out,cy .12s ease-out}.cursor-mascot .mascot-shine{fill:#fff9ea;opacity:.9}@keyframes mascot-float{0%,100%{translate:0 0}50%{translate:0 -5px}}@media(max-width:760px){.cursor-mascot{width:62px;height:62px;right:12px;bottom:12px}}@media(prefers-reduced-motion:reduce){.cursor-mascot{animation:none;transition:none}.cursor-mascot .mascot-pupil{transition:none}}
+  </style>
+</head>
+<body>
+  <div class="opening-screen" aria-hidden="true"><div class="opening-orbit"></div><span class="opening-kicker">TRABZON’DAN SEVGİYLE</span><strong>Tadım’a<br><em>hoş geldin!</em></strong><span class="opening-spark">✳</span></div>
+  <div class="topline">Trabzon'da günlük hazırlanan küçük mutluluklar</div>
+  <header class="wrap">
+    <a class="brand" href="#baslangic" aria-label="Tadım Pastanesi ana sayfa"><span class="brand-mark">T</span><span class="brand-name">Tadım Pastanesi<span class="brand-sub">Trabzon · 1995'ten beri</span></span></a>
+    <nav class="nav" aria-label="Ana menü"><a href="#lezzetler">Menü</a><a href="#fotograflar">Fotoğraflar</a><a href="#hikayemiz">Hikâyemiz</a><a class="nav-cta" href="#ziyaret">Bizi ziyaret et <span class="arrow">↗</span></a></nav>
+  </header>
+  <main>
+    <section class="hero wrap" id="baslangic">
+      <div class="hero-copy-wrap reveal"><div class="eyebrow">Günün en tatlı molası</div><h1>Bir dilim al,<br><em>keyfin yerine</em><br>gelsin.</h1><p class="hero-copy">Özenle hazırlanan pastalar, taptaze fırın kokusu ve sevdiklerinle paylaşacağın güzel anlar. Tadım'da her şey küçük bir mutluluk için.</p><div class="actions"><a class="btn" href="#lezzetler">Lezzetleri keşfet <span class="arrow">↘</span></a><a class="text-link" href="#ziyaret">Bize uğra <span class="arrow">→</span></a></div><div class="hero-note"><div class="avatars"><i class="avatar"></i><i class="avatar"></i><i class="avatar"></i></div><span>Trabzon'da tatlı bir gelenek</span></div></div>
+      <div class="hero-art reveal"><div class="art-halo"></div><div class="cake-card"><svg class="cake-svg" viewBox="0 0 400 360" role="img" aria-label="Çilekli kremalı pasta illüstrasyonu"><ellipse cx="202" cy="305" rx="150" ry="28" fill="#f8eee0"/><path d="M77 195 Q200 170 323 195 L306 277 Q200 314 94 277Z" fill="#f7e8ca"/><path d="M77 195 Q200 169 323 195 Q200 226 77 195Z" fill="#fff5dd"/><path d="M93 231 Q200 254 311 231 L306 252 Q201 279 98 252Z" fill="#d99479"/><path d="M83 193 Q200 168 317 193 Q300 205 283 197 Q263 189 247 201 Q228 212 210 198 Q191 185 172 201 Q151 214 132 197 Q111 184 96 202Z" fill="#fffaf0"/><path d="M97 249 Q200 273 304 249 L300 272 Q200 298 102 272Z" fill="#c85f2b"/><path d="M98 271 Q200 295 300 271 L300 282 Q200 309 98 282Z" fill="#f5dfbb"/><g fill="#e77936"><path d="M130 158c-14-26 12-44 27-26 12-22 40-9 33 13l-28 35Z"/><path d="M224 149c-13-24 11-40 25-23 11-20 37-8 30 12l-26 32Z"/><path d="M178 128c-9-20 11-31 21-17 9-15 28-5 22 11l-20 25Z"/></g><g stroke="#f7cab5" stroke-width="2" fill="none"><path d="M142 143l17 23M233 138l15 21M184 123l16 20"/></g><g fill="#587348"><path d="M147 133q-11-19 8-23 1 13-8 23M250 125q-3-18 16-17-3 14-16 17M195 111q1-17 17-12-5 12-17 12"/></g><path d="M94 218 Q111 228 127 218 T160 218 T193 218 T226 218 T259 218 T292 218 T312 218" fill="none" stroke="#fff8ea" stroke-width="8" stroke-linecap="round"/></svg></div><span class="spark s1">✳</span><span class="spark s2">✦</span><div class="art-caption">Günün favorisi<small>Çilekli yaş pasta</small></div></div>
+    </section>
+    <section class="photo-gallery wrap" id="fotograflar"><div class="gallery-head"><div><div class="eyebrow">Tadım'dan kareler</div><h2>Güzel anlar<br>burada birikir.</h2></div><p>Şimdilik konsept fotoğraflar ekledim. Bunlar gerçek Tadım ürün veya dükkân fotoğrafları değildir; gerçek kareler gelince değiştiririz.</p></div><div class="gallery-grid"><article class="gallery-card reveal"><button type="button" class="gallery-photo gallery-zoom" data-full="assets/tadim-cake.png" data-caption="Pastadan bir dilim · Konsept görsel" aria-label="Pastadan bir dilim fotoğrafını büyüt"><img src="assets/tadim-cake.png" alt="Çilekli kremalı pasta konsept fotoğrafı" loading="lazy"><span class="gallery-count">01</span></button><div class="gallery-caption"><strong>Pastadan bir dilim</strong><span>Konsept görsel</span></div></article><article class="gallery-card reveal"><button type="button" class="gallery-photo gallery-zoom" data-full="assets/tadim-pastries.png" data-caption="Fırından ve vitrinden · Konsept görsel" aria-label="Fırından ve vitrinden fotoğrafını büyüt"><img src="assets/tadim-pastries.png" alt="Pastane vitrininde tatlılar konsept fotoğrafı" loading="lazy"><span class="gallery-count">02</span></button><div class="gallery-caption"><strong>Fırından ve vitrinden</strong><span>Konsept görsel</span></div></article><article class="gallery-card reveal"><button type="button" class="gallery-photo gallery-zoom" data-full="assets/tadim-tea.png" data-caption="Çay yanı · Konsept görsel" aria-label="Çay yanı fotoğrafını büyüt"><img src="assets/tadim-tea.png" alt="Çay ve tatlı konsept fotoğrafı" loading="lazy"><span class="gallery-count">03</span></button><div class="gallery-caption"><strong>Çay yanı</strong><span>Konsept görsel</span></div></article></div></section>    <div class="ticker"><div class="ticker-track"><span>Günlük taze</span><b>✳</b><span>Özenle hazırlandı</span><b>✳</b><span>Paylaşması güzel</span><b>✳</b><span>Trabzon'un tadı</span></div></div>
+    <section class="wrap" id="lezzetler"><div class="section-head reveal"><div class="eyebrow" style="justify-content:center">Tadım'dan haberler</div><h2>Yeni menü<br>yolda.</h2><p>Menümüz yenileniyor. Ürünler ve güncel fiyatlar yeni liste paylaşılınca burada yerini alacak.</p></div>
+      <div class="menu-coming reveal"><div class="menu-illustration" aria-hidden="true">✳</div><div><div class="eyebrow">Vitrinde yakında</div><h3>Taze bir başlangıca az kaldı.</h3><p>Yeni menümüz 1 Ocak'ta güncellenecek. Liste elimize ulaştığında ürünleri ve fiyatları bu sayfaya ekleyeceğiz.</p><span class="menu-date">YENİ MENÜ · 1 OCAK</span></div></div>
+    </section>
+    <section class="story" id="hikayemiz"><div class="wrap story-grid"><div class="story-visual reveal"><div class="story-plate"><svg viewBox="0 0 140 140" aria-hidden="true"><circle cx="70" cy="70" r="62" fill="#f4e6cf"/><path d="M22 77q48-22 96 0l-6 28q-42 17-84 0Z" fill="#c88561"/><path d="M22 77q48-22 96 0-48 19-96 0" fill="#fff4df"/><path d="M31 85q40 15 79 0l-4 11q-36 14-71 0Z" fill="#c85f2b"/><circle cx="55" cy="65" r="10" fill="#e77936"/><circle cx="83" cy="61" r="9" fill="#ed8138"/><path d="M52 56q-4-10 5-12 0 8-5 12M81 52q-2-9 7-9-1 7-7 9" fill="#566b48"/></svg></div><div class="story-label">Biraz emek, bolca sevgi</div></div><div class="story-copy reveal"><div class="eyebrow">Bizim küçük hikâyemiz</div><h2>Güzel şeyler<br>aceleye gelmez.</h2><p>Tadım'da tariflerimizi özenle seçiyor, her gün taze hazırlıyoruz. Amacımız büyük laflar etmek değil; kapımızdan giren herkese gününü güzelleştirecek bir tat sunmak.</p><p>Trabzon'un kalbinde, İnönü Caddesi'nde bir kahveye ve tatlı bir molaya bekleriz.</p><div class="values"><div class="value"><strong>Her gün</strong><span>taze hazırlık</span></div><div class="value"><strong>Özenle</strong><span>seçilen malzeme</span></div><div class="value"><strong>Birlikte</strong><span>daha güzel</span></div></div></div></div></section>
+    <section class="visit wrap" id="ziyaret"><div class="visit-panel reveal"><div><div class="eyebrow">Yolun düşerse</div><h2>Tatlı bir mola<br>için bekleriz.</h2><p>Trabzon Ortahisar'da, İnönü Caddesi üzerindeyiz. Uğra, vitrinden favorini seç.</p><div class="hours"><span>⌖ <b>Gülbaharhatun, İnönü Cd. No:63</b> · Ortahisar, Trabzon</span></div></div><div class="visit-actions"><a class="btn btn-light" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.0046863%2C39.7125037" target="_blank" rel="noopener">Yol tarifi al <span class="arrow">↗</span></a><a class="map-link" href="https://www.google.com/maps/place/Tad%C4%B1m+Pastanesi/@41.0046863,39.7125037,17z/" target="_blank" rel="noopener">Google Haritalar'da aç</a></div></div></section>
+<section class="location wrap" aria-label="Pastanenin konumu"><div class="location-card reveal"><iframe class="location-map" title="Tadım Pastanesi'nin haritadaki konumu" src="https://maps.google.com/maps?q=41.0046863%2C39.7125037&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><div class="location-info"><div class="eyebrow">Bizi burada bul</div><h3>Ortahisar'ın kalbinde.</h3><p>Gülbaharhatun, İnönü Cd. No:63<br>61040 Ortahisar / Trabzon</p><p>Harita kodu: <strong>2P37+V2 Ortahisar</strong></p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.0046863%2C39.7125037" target="_blank" rel="noopener">Yol tarifi al <span class="arrow">↗</span></a></div></div></section>
+  </main>
+  <footer class="wrap"><span class="footer-brand">Tadım Pastanesi</span><span>Trabzon'dan, tatlılıkla. © <span id="year">2026</span></span><a href="#baslangic">Başa dön ↑</a></footer>
+  <div class="cursor-mascot" aria-hidden="true">
+    <svg viewBox="0 0 100 100" role="presentation">
+      <defs><linearGradient id="mascot-cake" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d89568"/><stop offset="1" stop-color="#ee8a45"/></linearGradient></defs>
+      <path d="M27 60h46l-5 25H32Z" fill="url(#mascot-cake)"/><path d="M31 70h39M33 78h35" fill="none" stroke="#f9dfb4" stroke-width="3" stroke-linecap="round"/>
+      <path d="M24 61c-9-3-8-14 0-17-2-10 10-15 17-9 5-13 22-12 26 0 9-4 18 5 14 14 8 5 5 13-3 14H24Z" fill="#fff1d8" stroke="#f1d9ba" stroke-width="2"/>
+      <circle cx="40" cy="53" r="8" fill="#fffefa"/><circle cx="61" cy="53" r="8" fill="#fffefa"/>
+      <circle class="mascot-pupil" data-base-x="40" data-base-y="53" cx="40" cy="53" r="4" fill="#49303a"/><circle class="mascot-pupil" data-base-x="61" data-base-y="53" cx="61" cy="53" r="4" fill="#49303a"/>
+      <circle class="mascot-shine" cx="39" cy="52" r="1.2"/><circle class="mascot-shine" cx="60" cy="52" r="1.2"/>
+      <path d="M45 65q5 5 10 0" fill="none" stroke="#c76530" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M47 32c-13-7-4-20 4-12 7-9 18 1 7 11l-7 5Z" fill="#b84455"/><path d="M51 21q-7-9 1-11 3 7-1 11m4 0q0-9 8-8-2 7-8 8" fill="#5a754c"/>
+    </svg>
+  </div>
+  <div class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Büyütülmüş fotoğraf">
+    <button class="lightbox-close" type="button" aria-label="Kapat">×</button>
+    <button class="lightbox-arrow lightbox-prev" type="button" aria-label="Önceki fotoğraf">‹</button>
+    <figure class="lightbox-figure"><img alt=""><figcaption></figcaption></figure>
+    <button class="lightbox-arrow lightbox-next" type="button" aria-label="Sonraki fotoğraf">›</button>
+  </div>
+  <script>
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const mascot = document.querySelector('.cursor-mascot');
+    const mascotPupils = Array.from(document.querySelectorAll('.mascot-pupil'));
+    window.addEventListener('pointermove', event => {
+      if (event.pointerType === 'touch' || !mascot) return;
+      const box = mascot.getBoundingClientRect();
+      const dx = event.clientX - (box.left + box.width / 2);
+      const dy = event.clientY - (box.top + box.height / 2);
+      const distance = Math.max(1, Math.hypot(dx, dy));
+      const reach = 4.2;
+      mascotPupils.forEach(pupil => {
+        pupil.setAttribute('cx', Number(pupil.dataset.baseX) + dx / distance * reach);
+        pupil.setAttribute('cy', Number(pupil.dataset.baseY) + dy / distance * reach);
+      });
+      const tilt = Math.max(-7, Math.min(7, dx / window.innerWidth * 12));
+      mascot.style.setProperty('--look-tilt', `${tilt}deg`);
+    });
+    if (!reducedMotion) {
+      const opening = document.querySelector('.opening-screen');
+      window.setTimeout(() => opening?.classList.add('opening-done'), 1900);
+      const layer = document.createElement('div');
+      layer.className = 'party-layer';
+      layer.setAttribute('aria-hidden', 'true');
+      const palette = ['#f2c988', '#fff2df', '#e28a4f', '#78916a', '#e9a7a0'];
+      for (let i = 0; i < 42; i++) {
+        const bit = document.createElement('i');
+        bit.className = 'party-bit';
+        bit.style.setProperty('--x', `${Math.random() * 100}%`);
+        bit.style.setProperty('--w', `${5 + Math.random() * 9}px`);
+        bit.style.setProperty('--h', `${8 + Math.random() * 13}px`);
+        bit.style.setProperty('--r', Math.random() > .5 ? '50%' : '2px');
+        bit.style.setProperty('--c', palette[i % palette.length]);
+        bit.style.setProperty('--dur', `${4.5 + Math.random() * 3}s`);
+        bit.style.setProperty('--delay', `${Math.random() * 1.4}s`);
+        bit.style.setProperty('--drift', `${-90 + Math.random() * 180}px`);
+        bit.style.setProperty('--spin', `${360 + Math.random() * 900}deg`);
+        layer.append(bit);
+      }
+      document.body.append(layer);
+      window.setTimeout(() => layer.remove(), 10000);
+      const track = document.querySelector('.ticker-track');
+      if (track) track.innerHTML += track.innerHTML;
+    }
+    const galleryButtons = Array.from(document.querySelectorAll('.gallery-zoom'));
+    const lightbox = document.querySelector('.lightbox');
+    const lightboxImage = lightbox.querySelector('img');
+    const lightboxCaption = lightbox.querySelector('figcaption');
+    const closeButton = lightbox.querySelector('.lightbox-close');
+    let activePhoto = 0;
+    let isTransitioning = false;
+    function showPhoto(index) {
+      activePhoto = (index + galleryButtons.length) % galleryButtons.length;
+      const button = galleryButtons[activePhoto];
+      lightboxImage.src = button.dataset.full;
+      lightboxImage.alt = button.querySelector('img').alt;
+      lightboxCaption.textContent = button.dataset.caption;
+    }
+    function changePhoto(direction) {
+      if (isTransitioning) return;
+      isTransitioning = true;
+      lightboxImage.classList.remove('photo-exit', 'photo-enter-left', 'photo-enter-right');
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        showPhoto(activePhoto + direction);
+        isTransitioning = false;
+        return;
+      }
+      lightboxImage.classList.add('photo-exit');
+      window.setTimeout(() => {
+        showPhoto(activePhoto + direction);
+        lightboxImage.classList.remove('photo-exit');
+        lightboxImage.classList.add(direction > 0 ? 'photo-enter-right' : 'photo-enter-left');
+        window.setTimeout(() => {
+          lightboxImage.classList.remove('photo-enter-left', 'photo-enter-right');
+          isTransitioning = false;
+        }, 420);
+      }, 150);
+    }
+    function openPhoto(index) {
+      showPhoto(index);
+      lightbox.hidden = false;
+      document.body.style.overflow = 'hidden';
+      closeButton.focus();
+    }
+    function closePhoto() {
+      lightbox.hidden = true;
+      document.body.style.overflow = '';
+      galleryButtons[activePhoto].focus();
+    }
+    galleryButtons.forEach((button, index) => button.addEventListener('click', () => openPhoto(index)));
+    closeButton.addEventListener('click', closePhoto);
+    lightbox.querySelector('.lightbox-prev').addEventListener('click', () => changePhoto(-1));
+    lightbox.querySelector('.lightbox-next').addEventListener('click', () => changePhoto(1));
+    lightbox.addEventListener('click', event => { if (event.target === lightbox) closePhoto(); });
+    document.addEventListener('keydown', event => {
+      if (lightbox.hidden) return;
+      if (event.key === 'Escape') closePhoto();
+      if (event.key === 'ArrowLeft') changePhoto(-1);
+      if (event.key === 'ArrowRight') changePhoto(1);
+    });
+    if (!reducedMotion) {
+      const art = document.querySelector('.hero-art');
+      if (art) {
+        art.addEventListener('pointermove', event => {
+          if (event.pointerType && event.pointerType !== 'mouse') return;
+          const bounds = art.getBoundingClientRect();
+          const x = Math.max(-1, Math.min(1, ((event.clientX - bounds.left) / bounds.width) * 2 - 1));
+          const y = Math.max(-1, Math.min(1, ((event.clientY - bounds.top) / bounds.height) * 2 - 1));
+          const put = (name, value) => art.style.setProperty(name, value);
+          art.classList.add('is-interacting');
+          put('--move-x', `${x * 22}px`);
+          put('--move-y', `${y * 16}px`);
+          put('--rot-x', `${-y * 12}deg`);
+          put('--rot-y', `${x * 14}deg`);
+          put('--twist', `${x * 1.5}deg`);
+          put('--ring-x', `${-x * 36}px`);
+          put('--ring-y', `${-y * 28}px`);
+          put('--halo-x', `${-x * 30}px`);
+          put('--halo-y', `${-y * 24}px`);
+          put('--spark-x', `${x * 12}px`);
+          put('--spark-y', `${y * 10}px`);
+          put('--caption-x', `${-x * 9}px`);
+          put('--caption-y', `${-y * 8}px`);
+          put('--caption-rotate', `${-x * 3}deg`);
+          put('--star-x', `${x * 12}px`);
+          put('--star-y', `${y * 10}px`);
+        });
+        const resetArt = () => {
+          art.classList.remove('is-interacting');
+          ['--move-x','--move-y','--rot-x','--rot-y','--twist','--ring-x','--ring-y','--halo-x','--halo-y','--spark-x','--spark-y','--caption-x','--caption-y','--caption-rotate','--star-x','--star-y'].forEach(name => art.style.removeProperty(name));
+        };
+        art.addEventListener('pointerleave', resetArt);
+        art.addEventListener('pointercancel', resetArt);
+      }
+    }
+    const items = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } }), {threshold:.12});
+      items.forEach(item => observer.observe(item));
+    } else items.forEach(item => item.classList.add('visible'));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
